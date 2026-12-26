@@ -1,0 +1,1 @@
+A FoundryVTT module for the Genesys system that adds a dice tray below the chat
