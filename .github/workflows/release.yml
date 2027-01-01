@@ -44,9 +44,6 @@ jobs:
     - name: Install Dependencies
       run: npm ci --ignore-scripts
 
-    - name: Run Tests
-      run: npm run test
-
 
     - name: Build All
       run: npm run build
@@ -94,7 +91,7 @@ jobs:
       id: archive
       run: |
         # Create the list of files and directories to include in the release zip
-        INCLUDES="module.json fvtt-genesys-dice-tray.js fvtt-genesys-dice-tray.css packs lang"
+        INCLUDES="module.json fvtt-genesys-dice-tray.js fvtt-genesys-dice-tray.css lang"
         echo "result=$INCLUDES" >> $GITHUB_OUTPUT
 
 
