@@ -53,6 +53,7 @@ jobs:
       run: |
         mv dist/fvtt-genesys-dice-tray.js fvtt-genesys-dice-tray.js
         mv dist/fvtt-genesys-dice-tray.css fvtt-genesys-dice-tray.css
+        mv dist/fonts fonts
 
 
     # Run some tests to make sure our `module.json` is correct
