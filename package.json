@@ -1,6 +1,6 @@
 {
   "name": "fvtt-genesys-dice-tray",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "description": "A FoundryVTT module for the Genesys system that adds a dice tray below the chat",
   "homepage": "https://github.com/DavidSigemo/fvtt-genesys-dice-tray#readme",
   "bugs": {
