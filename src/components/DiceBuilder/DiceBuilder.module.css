@@ -1,0 +1,6 @@
+.diceBuilder {
+  display: flex;
+  flex-direction: row;
+  gap: 0.25rem;
+  margin-top: 0.25rem;
+}

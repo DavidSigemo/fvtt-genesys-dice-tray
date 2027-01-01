@@ -1,0 +1,43 @@
+{
+  "id": "fvtt-genesys-dice-tray",
+  "title": "FVTT Genesys Dice Tray",
+  "description": "A FoundryVTT module for the Genesys system that adds a dice tray below the chat.",
+  "url": "https://github.com/DavidSigemo/fvtt-genesys-dice-tray",
+  "manifest": "https://raw.githubusercontent.com/DavidSigemo/fvtt-genesys-dice-tray/master/module.json",
+  "download": "https://github.com/DavidSigemo/fvtt-genesys-dice-tray/releases/download/release-0.0.1/fvtt-genesys-dice-tray-release-0.0.1.zip",
+  "authors": [
+    {
+      "name": "Blargh",
+      "discord": ".blargh"
+    }
+  ],
+  "version": "0.0.1",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "blargh-genesys",
+        "type": "system",
+        "manifest": "https://raw.githubusercontent.com/DavidSigemo/blargh-genesys/main/system.json",
+        "compatibility": {
+          "verified": "0.2.1"
+        }
+      }
+    ],
+    "requires": [
+      {
+        "id": "blargh-genesys",
+        "type": "module",
+        "manifest": "https://raw.githubusercontent.com/DavidSigemo/blargh-genesys/main/module.json",
+        "compatibility": {
+          "verified": "0.2.1"
+        }
+      }
+    ]
+  },
+  "esmodules": ["fvtt-genesys-dice-tray.js"],
+  "styles": ["fvtt-genesys-dice-tray.css"]
+}

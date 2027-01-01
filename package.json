@@ -1,0 +1,46 @@
+{
+  "name": "fvtt-genesys-dice-tray",
+  "version": "0.0.1",
+  "description": "A FoundryVTT module for the Genesys system that adds a dice tray below the chat",
+  "homepage": "https://github.com/DavidSigemo/fvtt-genesys-dice-tray#readme",
+  "bugs": {
+    "url": "https://github.com/DavidSigemo/fvtt-genesys-dice-tray/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DavidSigemo/fvtt-genesys-dice-tray.git"
+  },
+  "license": "ISC",
+  "author": "Blargh",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "deploy": "sh deploy.sh",
+    "preview": "vite preview",
+    "lint": "eslint src --ext .ts,.tsx",
+    "format": "prettier --write \"src/**/*.{ts,tsx,css,json}\""
+  },
+  "dependencies": {
+    "classnames": "^2.5.1",
+    "prosemirror-state": "^1.4.4",
+    "prosemirror-view": "^1.46.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@foundryvtt/foundryvtt-cli": "^3.0.5",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@typescript-eslint/eslint-plugin": "^8.77.0",
+    "@typescript-eslint/parser": "^8.77.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "eslint": "^9.39.5",
+    "eslint-plugin-react": "^7.37.5",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "prettier": "^3.10.3",
+    "typescript": "^6.0.3",
+    "vite": "^8.4.6"
+  }
+}
