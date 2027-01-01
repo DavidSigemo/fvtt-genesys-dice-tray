@@ -4,14 +4,14 @@
   "description": "A FoundryVTT module for the Genesys system that adds a dice tray below the chat.",
   "url": "https://github.com/DavidSigemo/fvtt-genesys-dice-tray",
   "manifest": "https://raw.githubusercontent.com/DavidSigemo/fvtt-genesys-dice-tray/master/module.json",
-  "download": "https://github.com/DavidSigemo/fvtt-genesys-dice-tray/releases/download/release-0.0.2/fvtt-genesys-dice-tray-release-0.0.2.zip",
+  "download": "https://github.com/DavidSigemo/fvtt-genesys-dice-tray/releases/download/release-0.0.3/fvtt-genesys-dice-tray-release-0.0.3.zip",
   "authors": [
     {
       "name": "Blargh",
       "discord": ".blargh"
     }
   ],
-  "version": "0.0.2",
+  "version": "0.0.3",
   "compatibility": {
     "minimum": "14",
     "verified": "14"
@@ -23,7 +23,7 @@
         "type": "system",
         "manifest": "https://raw.githubusercontent.com/DavidSigemo/blargh-genesys/main/system.json",
         "compatibility": {
-          "verified": "0.2.1"
+          "verified": "0.2.2"
         }
       }
     ],
@@ -33,7 +33,7 @@
         "type": "system",
         "manifest": "https://raw.githubusercontent.com/DavidSigemo/blargh-genesys/main/module.json",
         "compatibility": {
-          "verified": "0.2.1"
+          "verified": "0.2.2"
         }
       }
     ]

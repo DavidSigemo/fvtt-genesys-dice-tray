@@ -91,7 +91,7 @@ jobs:
       id: archive
       run: |
         # Create the list of files and directories to include in the release zip
-        INCLUDES="module.json fvtt-genesys-dice-tray.js fvtt-genesys-dice-tray.css lang"
+        INCLUDES="module.json fvtt-genesys-dice-tray.js fvtt-genesys-dice-tray.css lang fonts"
         echo "result=$INCLUDES" >> $GITHUB_OUTPUT
 
 
